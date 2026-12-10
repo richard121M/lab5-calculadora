@@ -7,7 +7,7 @@ entity calculadora is
         x , y, z: in bit;
 		  e : in bit;
         --- valores dos bits de a na operacao ---
-        a0, a1, a2, a3,a4, a5 : in bit;
+        a0, a1, a2, a3, a4, a5 : in bit;
         
         --- valores dos bits de b na operacao ---
         b0, b1, b2, b3, b4, b5 : in bit;
