@@ -55,5 +55,5 @@ begin
 	 Bi(5) <= (B(5) and not(x or y or z)) or (z and not(B(5) or x or y));
 	 
 	 
-	 cin <= (not(x or y) and z) or (not(x or z) and z);
+	 cin <= (not(x or y) and z) or (not(x or z) and y);
 end architecture behav;
