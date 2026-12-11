@@ -6,7 +6,6 @@ entity calculadora is
       x , y, z: in std_logic;
 		e : in std_logic;
 		clk : in std_logic;
-		cini : out std_logic; 
 		A :in std_logic_vector(5 downto 0);
 		B : in std_logic_vector(5 downto 0);
 		--Bn : out std_logic_vector(5 downto 0);
